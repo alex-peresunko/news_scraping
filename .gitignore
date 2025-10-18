@@ -27,6 +27,7 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+uv.lock
 
 # PyInstaller
 *.manifest
@@ -124,6 +125,9 @@ chroma_db/
 # Temporary files
 *.tmp
 *.temp
+
+# AI assistants hidden folders
+.codemie/
 
 # Application specific
 news_scraper.db
